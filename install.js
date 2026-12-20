@@ -1,0 +1,2 @@
+/* Crewboard TEST – made-up company for testing the generic app. Public settings only. */
+self.APP_INSTALL = {"id": "crewboard-test", "env": "TEST", "title": "Crewboard TEST", "server": "https://script.google.com/macros/s/AKfycbwAhYafCXx8vAw_ulWL817M1oTKePkqPHdvkaEUzSyEOXDahN80LFr9z7_ag_eauGMs/exec", "ns": "crewboard", "appBase": "https://samtodo-test.github.io/crewboard-test/", "expectedProject": "", "push": null, "assets": {}};
